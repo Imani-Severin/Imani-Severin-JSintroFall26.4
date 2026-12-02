@@ -169,6 +169,17 @@ nav {
 
 }
 
+#projects ul { 
+    font-size: 30px;
+    list-style: none;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+
+}
+
+
+
 
 
 

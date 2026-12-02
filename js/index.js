@@ -39,17 +39,41 @@ messageForm.addEventListener('submit' , (event) => {
     const newMessage = document.createElement('li');
     newMessage.innerHTML = (`<a href="mailto:${userEmail}">${userName}</a> <span>${userMessage}</span>`)
     
+     newMessage.appendChild(removeButton);
+     messageList.appendChild(newMessage);
+
     messageForm.reset(); 
+});
 
-})
+    const removeButton = document.createElement('button');
+    removeButton.innerText = 'remove'
+    removeButton.setAttribute('type' , 'button');
 
-const removeButton = document.createElement('button');
-removeButton.innerText = 'remove'
-removeButton.setAttribute('type' , 'button')
-
-removeButton.addEventListener('click' , () => {
+    removeButton.addEventListener('click' , () => {
     const entry = removeButton.parentNode;
     entry.remove();
-})
-    newMessage.appendChild(removeButton);
-    messageList.appendChild(newMessage);
+   
+});
+
+
+    const response = fetch('https://api.github.com/users/Imani-Severin/repos')
+    .then(response => response.json())
+    .then((repositories) => {
+        
+        console.log(repositories);
+        const projectSection = document.body.querySelector('#projects');
+        const projectList = projectSection.querySelector('ul');
+            for (let i = 0; i < repositories.length; i++) 
+            {
+                const project = document.createElement('li');
+                project.innerText = repositories[i].name;
+                projectList.appendChild(project);
+            }
+    })
+    .catch((error) => {
+        console.log('Oops, please try again!');
+        console.error(error);
+    });
+    
+
+    

@@ -155,11 +155,14 @@ margin-bottom: 1px;
 
 nav {
     font-size: 30px;
-    margin: auto;
-    padding-right: 20px;
     background-color:rgb(74, 116, 116);
-    text-align: right;
-    
+    margin: auto;
+    padding: 20px;
+    padding-bottom: 2px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
 }
 
 #message {

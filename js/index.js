@@ -22,6 +22,25 @@ for (let i = 0; i < skills.length; i++){
     skillsList.appendChild(skill);
 }
 
+const response = fetch('https://api.github.com/users/Imani-Severin/repos')
+    .then(response => response.json())
+    .then((repositories) => {
+        
+        console.log(repositories);
+        const projectSection = document.body.querySelector('#projects');
+        const projectList = projectSection.querySelector('ul');
+            for (let i = 0; i < repositories.length; i++) 
+            {
+                const project = document.createElement('li');
+                project.innerText = repositories[i].name;
+                projectList.appendChild(project);
+            }
+    })
+    .catch((error) => {
+        console.log('Oops, please try again!');
+        console.error(error);
+    });
+
 const messageForm = document.body.querySelector('form[name="leave_message"]');
 
 messageForm.addEventListener('submit' , (event) => {
@@ -50,26 +69,7 @@ messageForm.addEventListener('submit' , (event) => {
     });
 
     newMessage.appendChild(removeButton);
-    newMessage.appendChild(removeButton);
     messageList.appendChild(newMessage);
-
-    const response = fetch('https://api.github.com/users/Imani-Severin/repos')
-    .then(response => response.json())
-    .then((repositories) => {
-        
-        console.log(repositories);
-        const projectSection = document.body.querySelector('#projects');
-        const projectList = projectSection.querySelector('ul');
-            for (let i = 0; i < repositories.length; i++) 
-            {
-                const project = document.createElement('li');
-                project.innerText = repositories[i].name;
-                projectList.appendChild(project);
-            }
-    })
-    .catch((error) => {
-        console.log('Oops, please try again!');
-        console.error(error);
-    });
-     messageForm.reset(); 
+    
+    messageForm.reset(); 
 });

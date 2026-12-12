@@ -34,11 +34,10 @@ messageForm.addEventListener('submit' , (event) => {
 
     console.log(userName, userEmail, userMessage);
     
-    const messageSection = document.querySelector('#message');
+    const messageSection = document.querySelector('#messages');
     const messageList = messageSection.querySelector('ul');
     const newMessage = document.createElement('li');
     newMessage.innerHTML = (`<a href="mailto:${userEmail}">${userName}</a> <span>${userMessage}</span>`)
-        messageForm.reset();  
 
     const removeButton = document.createElement('button');
     removeButton.innerText = 'remove'
@@ -48,10 +47,11 @@ messageForm.addEventListener('submit' , (event) => {
     const entry = removeButton.parentNode;
     entry.remove();
 
-     newMessage.appendChild(removeButton);
+    });
+
+    newMessage.appendChild(removeButton);
     newMessage.appendChild(removeButton);
     messageList.appendChild(newMessage);
-    });
 
     const response = fetch('https://api.github.com/users/Imani-Severin/repos')
     .then(response => response.json())
@@ -71,4 +71,5 @@ messageForm.addEventListener('submit' , (event) => {
         console.log('Oops, please try again!');
         console.error(error);
     });
+     messageForm.reset(); 
 });

@@ -67,7 +67,7 @@ fetch('https://api.thecatapi.com/v1/breeds/' ,
         throw new Error('Oops, please try again!')
         return response.json()})
     .then(data => {
-    const searchInput = document.querySelector('#search-input').value;
+        const searchInput = document.querySelector('#search-input').value;
         const match = data.filter(breed => breed.name.replaceAll(' ' , '').toLowerCase() === (searchInput.replaceAll(' ' , '').toLowerCase()))
 
         if (match.length > 0) { 

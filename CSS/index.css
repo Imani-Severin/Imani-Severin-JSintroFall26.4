@@ -1,3 +1,4 @@
+/*background color*/
 body{
     background-color:rgb(143, 155, 247);
     color: rgb(243, 241, 246);
@@ -5,7 +6,7 @@ body{
     font-family: fraunces;
 }
 
-
+/*header container*/
 #header-container {
     background-color: rgb(2, 2, 36);;
     text-align: center;
@@ -20,6 +21,7 @@ body{
 
 }
 
+/*google font families*/
 .fraunces-<uniquifier> {
   font-family: "Fraunces", serif;
   font-optical-sizing: auto;
@@ -36,7 +38,7 @@ body{
   font-style: normal;
 }
 
-
+/*about section*/
 #about {
 
     background-color:
@@ -44,47 +46,12 @@ body{
      padding: 10px;
      padding-top: 1px;
      
-
 }
 
+/*Experience section*/
 #experience {
     background-color:cornflowerblue;
     padding: 10px;
-}
-p{
-    font-size: 20px;
-    margin: 30px;
-    font-weight: normal;
-}
-
-h2{
-    font-size: 40px;
-    font-weight: bold;
-    text-align: center;
-    margin: 30px;
-    color:rgb(80, 87, 137)
-}
-
-h3{
-    text-align: center;
-    font-size: 25px;
-    margin: 30px;
-}
-
-#skills ul {
-display: flex;
-flex-wrap: wrap;
-justify-content: center;
-align-items: baseline;
-list-style-type: none;
-}
-
-#skills li {
-font-size: 20px;
-font-weight: bold;
-padding-left: 20px;
-padding-right: 20px;
-padding-bottom: 7px;
 }
 
 #experience ul {
@@ -101,21 +68,6 @@ padding-bottom: 7px;
     padding: 10px;
     margin: 10px;
 }
-
-#connect ul {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    list-style: none;
-    padding-left: 10px;
-    padding-right: 10px;
-}
-
-#connect li{
-    margin-top: 1px;
-}
-
 
 .experience-list {
     list-style: none;
@@ -153,6 +105,59 @@ margin-bottom: 1px;
     margin-bottom: 0;
     margin-left: 0px;
 }
+/* styling for p, h2 and h3*/
+p{
+    font-size: 20px;
+    margin: 30px;
+    font-weight: normal;
+}
+
+h2{
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin: 30px;
+    color:rgb(80, 87, 137)
+}
+
+h3{
+    text-align: center;
+    font-size: 25px;
+    margin: 30px;
+}
+/*Skills section*/
+
+#skills ul {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: baseline;
+list-style-type: none;
+}
+
+#skills li {
+font-size: 20px;
+font-weight: bold;
+padding-left: 20px;
+padding-right: 20px;
+padding-bottom: 7px;
+}
+/* contact me section*/
+
+#connect ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#connect li{
+    margin-top: 1px;
+}
+/* Navigation section*/
 
 nav {
     font-size: 30px;
@@ -165,59 +170,12 @@ nav {
     justify-content: space-evenly;
     gap: 20px;
 }
-
+/*message section*/
 #message {
     text-align: center;
     margin: 30px;
     font-size: 20px;
 
-}
-
-#projects ul { 
-    font-size: 30px;
-    list-style: none;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-
-
-}
-
-.search-button {
-
-    margin: auto;
-    display: block;
-    background-color:rgb(203, 211, 213);
-    margin-bottom: 50px;
-    width: 100px;
-    height: 40px;
-    font-size: 20px;
-}
-
-.image-button {
-    display: block;
-    margin: auto;
-    background-color: rgb(203, 211, 213);
-     width: 200px;
-    height: 40px;
-    font-size: 20px;
-}
-
-.cat-photos {
-    background-color: rgb(137, 171, 182);
-    margin: auto;
-    padding: 10px;
-}
-
-.cat-breed{
-    background-color:rgb(143, 155, 247);
-    margin: auto;
-    padding: 10px; 
-}
-
-.results-container {
-    background-color:rgb(143, 155, 247);
-    display: block;
-    
 }
 
 #name-box {
@@ -245,6 +203,18 @@ nav {
     margin-top: 20px; 
     font-size: 20px;
 }
+
+/*github projects*/
+#projects ul { 
+    font-size: 30px;
+    list-style: none;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+
+}
+
+
 
 
 

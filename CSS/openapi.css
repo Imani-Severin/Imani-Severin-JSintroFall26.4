@@ -1,0 +1,39 @@
+/*open API image and search buttons*/
+.search-button {
+
+    margin: auto;
+    display: block;
+    background-color:rgb(203, 211, 213);
+    margin-bottom: 50px;
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+}
+
+.image-button {
+    display: block;
+    margin: auto;
+    background-color: rgb(203, 211, 213);
+     width: 200px;
+    height: 40px;
+    font-size: 20px;
+}
+
+/* Cat photo and breed styling*/
+.cat-photos {
+    background-color: rgb(137, 171, 182);
+    margin: auto;
+    padding: 10px;
+}
+
+.cat-breed{
+    background-color:rgb(143, 155, 247);
+    margin: auto;
+    padding: 10px; 
+}
+
+.results-container {
+    background-color:rgb(143, 155, 247);
+    display: block;
+    
+}

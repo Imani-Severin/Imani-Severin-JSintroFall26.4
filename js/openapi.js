@@ -11,6 +11,7 @@ const loadingText = 'Loading...';
 const displayLoadingText1 = document.createElement('p')
 catImg.after(displayLoadingText1);
 
+//image button and fetch call
 imageButton.addEventListener('click' , () => {
 
     displayLoadingText1.textContent = loadingText;
@@ -51,6 +52,7 @@ searchButton.before(resultsContainer);
 const displayLoadingText2 = document.createElement('p');
 searchButton.before(displayLoadingText2);
 
+//search button and fetch call
 searchButton.addEventListener('click' , () => {
 
     resultsContainer.textContent = '';
@@ -67,6 +69,7 @@ fetch('https://api.thecatapi.com/v1/breeds/' ,
         throw new Error('Oops, please try again!')
         return response.json()})
     .then(data => {
+        //search engine
         const searchInput = document.querySelector('#search-input').value;
         const match = data.filter(breed => breed.name.replaceAll(' ' , '').toLowerCase() === (searchInput.replaceAll(' ' , '').toLowerCase()))
 

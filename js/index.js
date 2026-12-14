@@ -1,3 +1,4 @@
+//copyright 
 const footer = document.createElement('footer');
 document.body.appendChild(footer);
 
@@ -11,6 +12,7 @@ footer.appendChild(copyright);
 footer.style.textAlign = 'center';
 copyright.style.fontSize = '15px';
 
+//Skills array
 const skills = ["Javascript", "CSS", "HTML","Github", "VS Code","FMOD", "Reaper", "Davinci Resolve 19"];
 const skillsSection = document.querySelector('#skills');
 const skillsList = skillsSection.querySelector('ul');
@@ -22,6 +24,7 @@ for (let i = 0; i < skills.length; i++){
     skillsList.appendChild(skill);
 }
 
+//fetch call to display github projects
 const response = fetch('https://api.github.com/users/Imani-Severin/repos')
     .then(response => response.json())
     .then((repositories) => {
@@ -41,6 +44,7 @@ const response = fetch('https://api.github.com/users/Imani-Severin/repos')
         console.error(error);
     });
 
+//event listener for message form
 const messageForm = document.body.querySelector('form[name="leave_message"]');
 
 messageForm.addEventListener('submit' , (event) => {
@@ -70,6 +74,6 @@ messageForm.addEventListener('submit' , (event) => {
 
     newMessage.appendChild(removeButton);
     messageList.appendChild(newMessage);
-    
+
     messageForm.reset(); 
 });

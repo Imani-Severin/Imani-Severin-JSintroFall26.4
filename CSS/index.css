@@ -1,11 +1,12 @@
+/*background color*/
 body{
-    background-color:rgb(179, 174, 174);
+    background-color:rgb(143, 155, 247);
     color: rgb(243, 241, 246);
     margin: 0;
     font-family: fraunces;
 }
 
-
+/*header container*/
 #header-container {
     background-color: rgb(2, 2, 36);;
     text-align: center;
@@ -20,6 +21,7 @@ body{
 
 }
 
+/*google font families*/
 .fraunces-<uniquifier> {
   font-family: "Fraunces", serif;
   font-optical-sizing: auto;
@@ -36,7 +38,7 @@ body{
   font-style: normal;
 }
 
-
+/*about section*/
 #about {
 
     background-color:
@@ -44,46 +46,12 @@ body{
      padding: 10px;
      padding-top: 1px;
      
-
 }
 
+/*Experience section*/
 #experience {
     background-color:cornflowerblue;
     padding: 10px;
-}
-p{
-    font-size: 20px;
-    margin: 30px;
-    font-weight: normal;
-}
-
-h2{
-    font-size: 40px;
-    font-weight: bold;
-    text-align: center;
-    margin: 30px;
-    color:rgb(80, 87, 137)
-}
-
-h3{
-    font-size: 25px;
-    margin: 30px;
-}
-
-#skills ul {
-display: flex;
-flex-wrap: wrap;
-justify-content: center;
-align-items: baseline;
-list-style-type: none;
-}
-
-#skills li {
-font-size: 20px;
-font-weight: bold;
-padding-left: 20px;
-padding-right: 20px;
-padding-bottom: 7px;
 }
 
 #experience ul {
@@ -100,21 +68,6 @@ padding-bottom: 7px;
     padding: 10px;
     margin: 10px;
 }
-
-#connect ul {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    list-style: none;
-    padding-left: 10px;
-    padding-right: 10px;
-}
-
-#connect li{
-    margin-top: 1px;
-}
-
 
 .experience-list {
     list-style: none;
@@ -152,16 +105,72 @@ margin-bottom: 1px;
     margin-bottom: 0;
     margin-left: 0px;
 }
+/* styling for p, h2 and h3*/
+p{
+    font-size: 20px;
+    margin: 30px;
+    font-weight: normal;
+}
+
+h2{
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin: 30px;
+    color:rgb(80, 87, 137)
+}
+
+h3{
+    text-align: center;
+    font-size: 25px;
+    margin: 30px;
+}
+/*Skills section*/
+
+#skills ul {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: baseline;
+list-style-type: none;
+}
+
+#skills li {
+font-size: 20px;
+font-weight: bold;
+padding-left: 20px;
+padding-right: 20px;
+padding-bottom: 7px;
+}
+/* contact me section*/
+
+#connect ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#connect li{
+    margin-top: 1px;
+}
+/* Navigation section*/
 
 nav {
     font-size: 30px;
-    margin: auto;
-    padding-right: 20px;
     background-color:rgb(74, 116, 116);
-    text-align: right;
-    
+    margin: auto;
+    padding: 20px;
+    padding-bottom: 2px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
 }
-
+/*message section*/
 #message {
     text-align: center;
     margin: 30px;
@@ -169,6 +178,33 @@ nav {
 
 }
 
+#name-box {
+    margin-right: 40px; 
+    width: 200px; 
+    padding: 15px; 
+    height: 10px;
+}
+
+#email-box {
+    margin-right: 40px; 
+    padding: 15px; 
+    width: 200px; 
+    height: 10px;
+}
+
+#message-box{
+    padding: 20px; 
+    width: 300px; 
+    height: 100px; 
+    margin-top: 50px;
+}
+
+#submit-button {
+    margin-top: 20px; 
+    font-size: 20px;
+}
+
+/*github projects*/
 #projects ul { 
     font-size: 30px;
     list-style: none;
@@ -177,6 +213,7 @@ nav {
 
 
 }
+
 
 
 

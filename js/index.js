@@ -1,3 +1,4 @@
+//copyright 
 const footer = document.createElement('footer');
 document.body.appendChild(footer);
 
@@ -11,6 +12,7 @@ footer.appendChild(copyright);
 footer.style.textAlign = 'center';
 copyright.style.fontSize = '15px';
 
+//Skills array
 const skills = ["Javascript", "CSS", "HTML","Github", "VS Code","FMOD", "Reaper", "Davinci Resolve 19"];
 const skillsSection = document.querySelector('#skills');
 const skillsList = skillsSection.querySelector('ul');
@@ -22,38 +24,8 @@ for (let i = 0; i < skills.length; i++){
     skillsList.appendChild(skill);
 }
 
-const messageForm = document.body.querySelector('form[name="leave_message"]');
-
-messageForm.addEventListener('submit' , (event) => {
-
-    event.preventDefault();
-
-    const userName = event.target.usersName.value;
-    const userEmail = event.target.usersEmail.value;
-    const userMessage = event.target.usersMessage.value;
-
-    console.log(userName, userEmail, userMessage);
-    
-    const messageSection = document.querySelector('#message');
-    const messageList = messageSection.querySelector('ul');
-    const newMessage = document.createElement('li');
-    newMessage.innerHTML = (`<a href="mailto:${userEmail}">${userName}</a> <span>${userMessage}</span>`)
-        messageForm.reset();  
-
-    const removeButton = document.createElement('button');
-    removeButton.innerText = 'remove'
-    removeButton.setAttribute('type' , 'button');
-
-    removeButton.addEventListener('click' , () => {
-    const entry = removeButton.parentNode;
-    entry.remove();
-
-     newMessage.appendChild(removeButton);
-    newMessage.appendChild(removeButton);
-    messageList.appendChild(newMessage);
-    });
-
-    const response = fetch('https://api.github.com/users/Imani-Severin/repos')
+//fetch call to display github projects
+const response = fetch('https://api.github.com/users/Imani-Severin/repos')
     .then(response => response.json())
     .then((repositories) => {
         
@@ -71,4 +43,37 @@ messageForm.addEventListener('submit' , (event) => {
         console.log('Oops, please try again!');
         console.error(error);
     });
+
+//event listener for message form
+const messageForm = document.body.querySelector('form[name="leave_message"]');
+
+messageForm.addEventListener('submit' , (event) => {
+
+    event.preventDefault();
+
+    const userName = event.target.usersName.value;
+    const userEmail = event.target.usersEmail.value;
+    const userMessage = event.target.usersMessage.value;
+
+    console.log(userName, userEmail, userMessage);
+    
+    const messageSection = document.querySelector('#messages');
+    const messageList = messageSection.querySelector('ul');
+    const newMessage = document.createElement('li');
+    newMessage.innerHTML = (`<a href="mailto:${userEmail}">${userName}</a> <span>${userMessage}</span>`)
+
+    const removeButton = document.createElement('button');
+    removeButton.innerText = 'remove'
+    removeButton.setAttribute('type' , 'button');
+
+    removeButton.addEventListener('click' , () => {
+    const entry = removeButton.parentNode;
+    entry.remove();
+
+    });
+
+    newMessage.appendChild(removeButton);
+    messageList.appendChild(newMessage);
+
+    messageForm.reset(); 
 });

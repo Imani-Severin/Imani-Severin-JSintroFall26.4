@@ -20,16 +20,18 @@
 }
 
 /* Cat photo and breed styling*/
-.cat-photos {
+#cat-photos {
     background-color: rgb(137, 171, 182);
     margin: auto;
     padding: 10px;
+    scroll-margin-top: 30vh;
 }
 
-.cat-breed{
+#cat-breed{
     background-color:rgb(143, 155, 247);
     margin: auto;
     padding: 10px; 
+    scroll-margin-top: 30vh;
 }
 
 .results-container {
